@@ -31,7 +31,7 @@ description: Conventions for aggregate repositories, loading and persistence.
 - Do not expose `IQueryable<T>` or persistence-specific types.
 - Do not accept arbitrary include expressions or loading options.
 - Encapsulate aggregate hydration within repository implementations.
-- Keep read-only queries and projections in separate application-layer query interfaces.
+- Keep read-only data access and projections in separate application-layer readers.
 
 ## Partial loading
 

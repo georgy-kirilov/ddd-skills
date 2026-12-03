@@ -41,7 +41,7 @@ public sealed partial class Profile
     public static class ConfigureErrors
     {
         public static readonly DomainError InvalidDateRange = new(
-            1102,
+            1103,
             "The end date cannot precede the start date.");
     }
 }

@@ -7,10 +7,10 @@ description: Conventions for domain exceptions, error definitions, codes, messag
 
 ## Exception types
 
-- Use `DomainException` for expected business rule violations.
-- Use `DomainFaultException` for unexpected domain inconsistencies or failed internal assumptions.
-- Declare both as `public sealed class` types inheriting from an abstract `DomainExceptionBase`.
-- Centralize error storage, parameter handling and message rendering in the base class.
+- Use `DomainException` for expected business and application-level rejections.
+- Use `DomainFaultException` for unexpected inconsistencies or failed internal assumptions.
+- Use both exception types in the domain and application layers.
+- Do not introduce separate application exception types.
 - Support optional inner exceptions only in `DomainFaultException`.
 - Introduce additional exception types only when justified.
 

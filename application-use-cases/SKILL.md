@@ -42,6 +42,12 @@ description: Conventions for organizing and implementing application use cases, 
 - Do not persist changes within query handlers.
 - Do not catch domain exceptions unless recovery or translation is required.
 
+## Errors
+
+- Use `DomainException` and `DomainFaultException` for application-level failures.
+- Declare handler-specific errors within a single nested `public static class Errors`.
+- Follow the `domain-exceptions` skill.
+
 ## Aggregate coordination
 
 - Prefer mutating a single aggregate per command.

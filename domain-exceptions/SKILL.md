@@ -27,7 +27,7 @@ description: Conventions for domain exceptions, error definitions, codes, messag
 - Reserve the first two digits (10–99) for the domain area and the last two (01–99) for the specific error.
 - Maintain an explicit allocation of error code ranges.
 - Assign codes explicitly using integer literals.
-- Ensure codes are globally unique within the application.
+- Ensure codes are globally unique across all layers.
 - Never change or reuse published codes.
 - Enforce uniqueness and range validity through automated tests.
 
@@ -49,8 +49,9 @@ description: Conventions for domain exceptions, error definitions, codes, messag
 
 ## Error organization
 
-- Declare general errors within a nested `public static class Errors`.
-- Declare operation-specific errors within nested `public static class {MethodName}Errors` classes.
+- Declare general domain errors within a nested `public static class Errors`.
+- Declare operation-specific domain errors within nested `public static class {MethodName}Errors` classes.
+- Declare application handler errors within a single nested `public static class Errors`.
 - Classify errors by semantic ownership rather than usage frequency.
 - Reuse semantically equivalent error definitions.
 - Avoid redundant entity or operation prefixes in error names.

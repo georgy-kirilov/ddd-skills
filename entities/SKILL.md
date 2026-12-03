@@ -16,6 +16,7 @@ description: Conventions for defining, constructing and encapsulating entities a
 - Do not use `required` on mutable properties.
 - Initialize mutable properties during factory construction.
 - Enforce invariants concerning the entity's own state.
+- Keep all entity and factory methods synchronous.
 
 ## Non-root entities
 

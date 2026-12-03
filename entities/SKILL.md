@@ -34,8 +34,14 @@ description: Conventions for defining, constructing and encapsulating entities a
 - Return the aggregate root's interface from factory methods.
 - Enforce aggregate-wide invariants.
 - Control the creation, mutation and removal of constituent entities.
-- Do not expose mutable collections of constituent entities.
 - Interact with aggregate roots and their factories through their respective interfaces in the application layer.
+
+## Encapsulation
+
+- Keep constituent entity collections private.
+- Do not expose mutable constituent entity instances, directly or through read-only collections.
+- Expose immutable snapshots only when external access to constituent state is required.
+- Introduce query methods and state accessors only when justified by a concrete use case.
 
 ## Data access
 

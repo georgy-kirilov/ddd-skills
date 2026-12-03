@@ -62,6 +62,7 @@ description: Conventions for defining domain operations, inputs, validation and 
 - Prefer private helpers over composing public state-mutating operations.
 - Extract shared behavior when it improves readability or eliminates meaningful duplication.
 - Avoid unnecessary helper methods.
+- Declare operation members in order: method, input type, operation-specific errors.
 
 ## References
 

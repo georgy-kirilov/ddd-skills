@@ -60,3 +60,8 @@ description: Conventions for defining, constructing and encapsulating entities a
 - Keep methods, related input types, operation-specific errors and exclusive helper methods together.
 - Group closely related operations where appropriate.
 - Preserve accessibility and encapsulation when splitting implementations.
+
+## References
+
+- When implementing non-root entities, consult [entity.cs](references/entity.cs).
+- When implementing aggregate roots, consult [aggregate-root.cs](references/aggregate-root.cs).

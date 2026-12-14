@@ -52,13 +52,14 @@ description: Conventions for defining, constructing and encapsulating entities a
 
 ## File organization
 
-- Keep the entity implementation and its nested types in a single file by default.
+- Keep types belonging exclusively to the same aggregate in the same folder and namespace.
+- Keep the entity implementation in a single file by default.
 - Split implementations using `partial` only when explicitly required.
 - Keep all entity properties, instance fields and constructors in the main `{EntityName}.cs` file.
 - Keep general error definitions in the main file.
-- Organize additional files by domain operation, not member category.
+- Organize additional partial files by domain operation, not member category.
 - Name operation-specific files `{EntityName}.{OperationName}.cs`.
-- Keep methods, related input types, operation-specific errors and exclusive helper methods together.
+- Keep methods, nested input types, operation-specific errors and exclusive helper methods together.
 - Group closely related operations where appropriate.
 - Preserve accessibility and encapsulation when splitting implementations.
 

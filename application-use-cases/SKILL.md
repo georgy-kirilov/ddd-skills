@@ -9,7 +9,7 @@ description: Conventions for organizing and implementing application use cases, 
 
 - Organize use cases by feature and operation.
 - Define a dedicated command or query and its corresponding handler.
-- Keep use-case-specific types, readers and dependencies alongside their handler.
+- Keep use-case-specific types, readers and dependencies in the same folder as their handler.
 - Move shared components to the nearest common feature scope.
 - Do not use mediators, generic handler interfaces or handler base classes.
 

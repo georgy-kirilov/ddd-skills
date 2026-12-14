@@ -10,8 +10,8 @@
 
 ## File organization
 
-- Declare exactly one top-level type per file.
-- Name each file after its top-level type.
+- Declare at most one top-level type per C# source file.
+- Name the primary declaration file after its top-level type.
 - Declare nested types in files belonging to their containing type.
 - Name additional partial declaration files `{TypeName}.{Purpose}.cs`.
 

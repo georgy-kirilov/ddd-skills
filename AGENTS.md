@@ -17,5 +17,5 @@
 
 ## References
 
-- Reference files may consolidate multiple types for illustrative purposes.
-- Follow the defined conventions regardless of how reference files are organized.
+- Reference files and inline examples may consolidate multiple types for illustrative purposes.
+- Follow the defined conventions regardless of how examples are organized.

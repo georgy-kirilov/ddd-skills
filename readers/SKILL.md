@@ -13,7 +13,7 @@ description: Conventions for read-only data access, projections and data acquisi
 - Name implementations `{ConceptName}Reader`.
 - Do not introduce generic reader interfaces.
 - Do not restrict readers to aggregate boundaries.
-- Keep readers and projections alongside their consuming use case.
+- Keep use-case-specific reader interfaces and projection types in the same folder as their consuming use case.
 - Move shared readers and projections to the nearest common feature scope.
 
 ## Naming and signatures
